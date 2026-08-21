@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Split PDF Online Free - Extract PDF Pages | DevVault</title>
+<meta name="description" content="Split a PDF into separate pages or custom ranges (e.g. 1-3, 5-7). Each part downloads as its own PDF, or all parts as a ZIP. All in your browser.">
+<meta name="robots" content="index, follow">
+<!-- canonical removed -->
+<link rel="stylesheet" href="style.css">
+<script src="lib/pdf-lib.min.js"></script><script src="lib/jszip.min.js"></script>
+<script src="pdf-tools-app.js"></script>
+<script>
+
+var input=document.getElementById('fi'); var out=document.getElementById('out');
+var mode='all';
+function setMode(m){ mode=m; document.querySelectorAll('.mode-btn').forEach(function(b){b.style.opacity=b.dataset.m==mode?1:.4;}); }
+async function doSplit(){ var f=input.files[0]; if(!f){alert('Select a PDF first');return;} var range=document.getElementById('range').value;
+  var r = mode==='all' ? await PDFTools.split(f,'all') : await PDFTools.split(f,'range',range);
+  if(r.ok){ PDFTools.dload(r.blob,r.name); out.innerHTML='<p style="color:#16a34a">'+r.msg+'</p>'; } else { out.innerHTML='<p style="color:#dc2626">'+r.msg+'</p>'; } }
+</script>
+</head>
+<body>
+<header class="top"><a href="https://gitvaults.com/" class="logo">DevVault</a><nav><a href="https://gitvaults.com/tools/">All PDF Tools</a><a href="https://gitvaults.com/">Home</a></nav></header>
+<main class="wrap">
+  <h1>Split PDF Files Online</h1>
+  <p class="sub">Split a PDF into separate pages or custom ranges (e.g. 1-3, 5-7). Each part downloads as its own PDF, or all parts as a ZIP. All in your browser.</p>
+
+  <section class="tool" id="tool">
+    <div class="tool-head"><span>🛠️ Online Tool</span><span class="priv">🔒 Local processing - files never uploaded</span></div>
+    <div class="tool-body"><input type="file" id="fi" accept="application/pdf"><div style="margin:10px 0"><button class="mode-btn" data-m="all" onclick="setMode('all')">Every page</button> <button class="mode-btn" data-m="range" onclick="setMode('range')">Custom ranges</button></div><input type="text" id="range" placeholder="e.g. 1-3, 5-7" style="display:none"><button onclick="doSplit()">Split PDF</button><div id="out"></div></div>
+  </section>
+
+  <section class="sec">
+    <h2>How It Works</h2>
+    <ol><li>Upload the PDF you want to split.</li><li>Choose mode: every page as a separate file, or custom ranges like '1-3, 5-7'.</li><li>Click 'Split PDF' - processing happens locally.</li><li>Download the individual PDFs or the ZIP of all parts.</li></ol>
+  </section>
+
+  <section class="sec">
+    <h2>Features</h2>
+    <ul><li>Split by every page or custom page ranges</li><li>Output as individual PDFs or a single ZIP</li><li>Local browser processing - private and fast</li><li>Free, unlimited, no watermarks</li><li>Works on all devices</li></ul>
+  </section>
+
+  <section class="sec">
+    <h2>FAQ</h2>
+    <details><summary>Can I split specific pages only?</summary><p>Yes, use range syntax like '1-3, 5, 8-10' to extract only the pages you need.</p></details><details><summary>Is the split done on my computer?</summary><p>Yes, the entire operation runs in your browser - nothing is uploaded.</p></details><details><summary>What format is the output?</summary><p>Each part is a standard PDF file, or you can download all parts as a ZIP archive.</p></details><details><summary>Is there a file size limit?</summary><p>No hard limit, though very large files take longer since everything runs locally.</p></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related Tools</h2>
+    <div class="rels"><a class="rel" href="https://gitvaults.com/tools/pdf-merge/">PDF Merge</a><a class="rel" href="https://gitvaults.com/tools/pdf-extract-pages/">PDF Extract Pages</a><a class="rel" href="https://gitvaults.com/tools/pdf-delete-pages/">PDF Delete Pages</a></div>
+  </section>
+
+  <p class="kw">Keywords: split pdf online · extract pages from pdf · pdf splitter free · separate pdf pages</p>
+</main>
+<footer class="foot"><p>© 2026 DevVault · <a href="https://gitvaults.com/tools/">Online PDF Tools</a> · All processing is local in your browser</p></footer>
+</body>
+</html>
