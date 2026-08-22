@@ -1,6 +1,6 @@
-# PDF Split
+# Pdf Split
 
-> Free PDF Split tool by [GitVaults](https://gitvaults.com). Runs 100% locally — your files never leave your device.
+> Free Pdf Split tool by [知办库 Zhibanku](https://www.zhibanku.com). Runs 100% locally — your files never leave your device.
 
 ## ✨ Features
 
@@ -11,13 +11,13 @@
 
 ## 🚀 Try It Online
 
-**[GitVaults PDF Split](https://gitvaults.com/tools/pdf-split/)**
+**[PDF 分割 — 在线工具](https://www.zhibanku.com/pdf-tools/pdf-split.html)**
 
 Use it instantly in your browser, no installation required.
 
 ## 💾 Portable Version (Windows)
 
-**[Download the portable app](https://gitvaults.com/download/pdf-split/)**
+**[下载绿色版（ZIP）](https://www.zhibanku.com/pdf-tools/pdf-split.html)**
 
 - No installation, no registry changes, no leftovers
 - Works on Windows 10 / 11 (64-bit)
@@ -46,10 +46,17 @@ MIT License — see [LICENSE](LICENSE).
 
 ## 🔗 Links
 
-- Official website (GitVaults): [https://gitvaults.com](https://gitvaults.com)
-- Online tool: [GitVaults PDF Split](https://gitvaults.com/tools/pdf-split/)
-- Download page: [https://gitvaults.com/download/pdf-split/](https://gitvaults.com/download/pdf-split/)
+- Official website: [https://www.zhibanku.com](https://www.zhibanku.com)
+- Online tool: [PDF 分割](https://www.zhibanku.com/pdf-tools/pdf-split.html)
+- Download page: [PDF 分割 绿色版](https://www.zhibanku.com/pdf-tools/pdf-split.html)
 - Issues: [https://github.com/aaqunar-a11y/pdf-split/issues](https://github.com/aaqunar-a11y/pdf-split/issues)
 
 ---
-© 2026 GitVaults · https://gitvaults.com
+© 2026 知办库 Zhibanku · https://www.zhibanku.com
+
+---
+
+## Links
+
+- [知办库 Zhibanku](https://www.zhibanku.com) — free online tools, green software downloads & office templates
+- [PDF 分割（在线免费）](https://www.zhibanku.com/pdf-tools/pdf-split.html)
